@@ -454,27 +454,42 @@ cp.addEventListener('click',()=>{
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(copied,()=>{pick();try{document.execCommand('copy')&&copied()}catch(e){}})}
   else{pick();try{document.execCommand('copy')&&copied()}catch(e){}}
 });
-/* Visitor counter: counts each browser once, via counterapi.dev */
-const VC_URL='https://api.counterapi.dev/v1/angkortoantarctica-live/visitors';
+/* Visitor counter: counts each browser once. Tries Abacus first, then counterapi.dev */
+const VC_NS='angkortoantarctica.live',VC_KEY='visitors';
+const VC_SOURCES=[
+  {base:'https://abacus.jasoncameron.dev',up:'/hit/',get:'/get/',read:d=>d.value},
+  {base:'https://api.counterapi.dev/v1',up:'/',get:'/',upSuffix:'/up',read:d=>d.count}
+];
 let visitCount=null;
 function renderCount(){
   if(visitCount===null)return;
   document.getElementById('vc').textContent=visitCount.toLocaleString(lang==='km'?'km-KH':'en-US');
   document.getElementById('visits').hidden=false;
 }
+async function vcCall(src,increment){
+  const path=increment
+    ? src.up+VC_NS+'/'+VC_KEY+(src.upSuffix||'')
+    : src.get+VC_NS+'/'+VC_KEY;
+  const r=await fetch(src.base+path,{cache:'no-store'});
+  if(!r.ok)throw new Error(r.status);
+  const n=src.read(await r.json());
+  if(typeof n!=='number')throw new Error('bad');
+  return n;
+}
 async function loadVisits(){
   let seen=false;
   try{seen=!!localStorage.getItem('counted')}catch(e){}
-  try{
-    let r=await fetch(VC_URL+(seen?'/':'/up'));
-    if(!r.ok&&seen)r=await fetch(VC_URL+'/up');
-    if(!r.ok)return;
-    const d=await r.json();
-    if(typeof d.count!=='number')return;
-    visitCount=d.count;
-    if(!seen){try{localStorage.setItem('counted','1')}catch(e){}}
-    renderCount();
-  }catch(e){}
+  for(const src of VC_SOURCES){
+    try{
+      let n;
+      if(seen){try{n=await vcCall(src,false)}catch(e){n=await vcCall(src,true)}}
+      else n=await vcCall(src,true);
+      visitCount=n;
+      if(!seen){try{localStorage.setItem('counted','1')}catch(e){}}
+      renderCount();
+      return;
+    }catch(e){}
+  }
 }
 loadVisits();
 try{if(localStorage.getItem('lang')==='km')setLang('km')}catch(e){}
