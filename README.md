@@ -51,7 +51,22 @@ For partnerships, sponsorships and media enquiries, email [angkortoantarctica@ou
 
 ## About the website
 
-This repository contains the [English and Khmer campaign website](https://angkortoantarctica.live/). The page, styles, scripts and translations live in `index.html`. The `logos/` directory contains the site icons and social preview image.
+This repository contains the [English and Khmer campaign website](https://angkortoantarctica.live/). English and Khmer text stays together in the HTML so editors can review both versions side by side.
+
+```text
+├── assets/
+│   ├── css/style.css     # Layout, typography and responsive styles
+│   └── js/
+│       ├── app.js        # Language switching, navigation and support controls
+│       ├── scene.js      # Scroll animation for the Antarctic landscape
+│       └── visitors.js   # Visitor counter
+├── logos/                # Favicons and social preview image
+├── index.html            # Campaign content, illustrations and metadata
+├── robots.txt
+└── sitemap.xml
+```
+
+Keep the site verification file at the repository root.
 
 ### Run locally
 
