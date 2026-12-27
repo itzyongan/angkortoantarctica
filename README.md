@@ -1,190 +1,70 @@
 # From Angkor to Antarctica
 
-**One generation. One extraordinary journey. One country represented at the bottom of the world.**
+[![Campaign website](https://img.shields.io/badge/Campaign-angkortoantarctica.live-0b1f33?style=flat-square)](https://angkortoantarctica.live/)
+[![Languages](https://img.shields.io/badge/Languages-English%20%7C%20Khmer-f2a900?style=flat-square)](#about-the-website)
 
-[![Live Website](https://img.shields.io/badge/Website-Live-0b1f33?style=flat)](https://angkortoantarctica.live/)
-[![Languages](https://img.shields.io/badge/Languages-English%20%7C%20Khmer-f2a900?style=flat)](#language-support)
+We’re a group of young Cambodians planning Cambodia’s first Gen Z expedition to the geographic South Pole. Our goal is to ski the final **111 km** across Antarctica and bring what we learn back to students at **20 schools and universities** in Cambodia.
 
-**From Angkor to Antarctica** is a Cambodian Gen Z expedition initiative with an ambition to take Cambodian youth to the geographic South Pole.
+[Explore the mission](https://angkortoantarctica.live/#mission) · [Back the expedition](https://angkortoantarctica.live/#back) · [Follow the team on TikTok](https://www.tiktok.com/@angkortoantarctica)
 
-The project aims to demonstrate what young Cambodians can achieve, represent Cambodia in one of the world's most remote environments, and bring the journey home through climate education, cultural exchange, and youth leadership.
+## The expedition
 
-🌐 **Website:** https://angkortoantarctica.live/
+The final degree of latitude between 89° south and the South Pole covers roughly 111 km. We plan to travel that distance on skis, documenting the journey so students in Cambodia can follow the team’s preparation, see Antarctica through Cambodian eyes and explore how a changing climate connects distant parts of the world.
 
-## Our Mission
+## The fundraising campaign
 
-This is a mission, not a holiday.
+Our first goal is **US$125,000 in seed funding**. Specialist packages for the final degree alone can cost US$81,000 to US$90,000 or more per person, before international flights, equipment, insurance and preparation. A five-person expedition could cost more than US$400,000.
 
-The expedition brings together four core objectives:
+The [campaign budget](https://angkortoantarctica.live/#budget) outlines one possible way to raise the initial funds. These figures are targets. They do not represent confirmed pledges.
 
-- **Youth Achievement** — Show that Cambodian young people can aspire to, plan, and accomplish extraordinary international challenges.
-- **National Representation** — Put Cambodia on the map in an environment where it is rarely represented.
-- **Environmental Awareness** — Connect the journey to climate change and environmental education.
-- **Cultural Exchange** — Document the expedition and share it with Cambodian school and university students.
+| Funding source | Proposed contribution |
+| --- | ---: |
+| Corporate sponsors | US$40,000 |
+| Public fundraising in Cambodia | US$25,000 |
+| International donors | US$25,000 |
+| Universities and foundations | US$20,000 |
+| Media partners | US$15,000 |
+| **Seed funding goal** | **US$125,000** |
 
-## The Challenge
+### Our 90-day plan
 
-The expedition concept includes skiing the final **111 km** (the Last Degree) to the geographic South Pole.
+| Days | Planned activities |
+| --- | --- |
+| 1–20 | Release a short film introducing the team and the challenge. |
+| 21–40 | Host a fundraising event in Phnom Penh with universities, businesses and media partners. |
+| 41–65 | Open international crowdfunding and reach out to the Cambodian diaspora, alumni and youth and climate organisations. |
+| 66–90 | Share training footage, progress reports and educational videos, then hold a closing event. |
 
-The website presents the following indicative planning figures:
+## Bringing the journey home
 
-| Item | Estimated Cost |
-|---|---:|
-| Last Degree expedition per person | US$81,000–90,000+ |
-| Potential five-person expedition | US$400,000+ |
-| Initial fundraising target | US$125,000 |
+After the expedition, we plan to visit 20 Cambodian schools and universities. Students will hear directly from the team about preparing for the journey, working together on the ice and studying climate change through Antarctica.
 
-These are planning estimates, not confirmed quotes or secured funding. Specialist expedition packages exclude international flights, personal equipment, insurance, and preparation.
+Our [education and outreach plans](https://angkortoantarctica.live/#legacy) also include a short documentary, a climate education series for social media, a youth leadership programme and a photography exhibition in Phnom Penh.
 
-### Fundraising Target
+## Get involved
 
-Our first goal is to raise US$125,000 through a partnership-based funding model.
+- **Individuals** can [support the expedition on WhyDonate](https://whydonate.com/fundraising/angkortoantarctica) or share the campaign. Supporter rewards are digital.
+- **Schools and universities** can contact us about student presentations and educational partnerships.
+- **Businesses and media partners** can explore [sponsorship opportunities](https://angkortoantarctica.live/#legacy) for the expedition, film, exhibition and school programme.
 
-| Funding Source | Target |
-|---|---:|
-| Corporate Sponsors | $40,000 |
-| Cambodian Public Campaign | $25,000 |
-| International Donors | $25,000 |
-| Universities & Foundations | $20,000 |
-| Media Partnerships | $15,000 |
-| **Total** | **$125,000** |
+For partnerships, sponsorships and media enquiries, email [angkortoantarctica@outlook.com](mailto:angkortoantarctica@outlook.com).
 
-*Illustrative funding allocation only. These are not secured commitments.*
+## About the website
 
-## What Cambodia Gets Back
+This repository contains the [English and Khmer campaign website](https://angkortoantarctica.live/). The page, styles, scripts and translations live in `index.html`. The `logos/` directory contains the site icons and social preview image.
 
-The expedition is intended to create a lasting educational and cultural legacy in Cambodia.
+### Run locally
 
-Planned outcomes include:
+With Git and Python 3 installed, run the following commands.
 
-- Presentations at 20 Cambodian schools and universities.
-- A short documentary about the expedition.
-- A social media series about climate change and Antarctica.
-- A youth leadership programme focused on resilience, teamwork, and international ambition.
-- A photographic exhibition in Phnom Penh.
-
-## Support the Expedition
-
-Every supporter helps bring Cambodia one step closer to the South Pole.
-
-Visit our website to learn about the campaign and ways to contribute.
-
-**Website:** https://angkortoantarctica.live/
-
-**Fundraising:** [Support us on WhyDonate](https://whydonate.com/fundraising/angkortoantarctica)
-
-**TikTok:** [@angkortoantarctica](https://www.tiktok.com/@angkortoantarctica)
-
-**Email:** angkortoantarctica@outlook.com
-
-## About This Repository
-
-This repository contains the public-facing website for From Angkor to Antarctica.
-
-The website is built using lightweight, browser-native technologies:
-
-- **HTML5** — Page structure and content.
-- **CSS3** — Responsive layout, styling, and typography.
-- **Vanilla JavaScript** — Language switching and contribution interactions.
-- **SVG** — Original Angkor Wat and Antarctic landscape illustration.
-
-No frontend framework, package manager, or build process is required.
-
-### Website Features
-
-- Responsive single-page website.
-- English and Khmer language support.
-- Custom visual identity inspired by Cambodia and Antarctica.
-- Interactive language switcher.
-- Expedition mission and objectives.
-- Expedition cost and fundraising breakdown.
-- 90-day campaign timeline.
-- Educational legacy and sponsorship information.
-- Interactive contribution selector linked to WhyDonate.
-- SEO metadata and social sharing previews.
-- Accessibility features, including keyboard focus and reduced-motion support.
-
-## Getting Started
-
-The website is static and does not require dependency installation.
-
-### 1. Clone the repository
-
-\`\`\`bash
+```sh
 git clone https://github.com/itzyongan/angkortoantarctica.git
 cd angkortoantarctica
-\`\`\`
+python -m http.server 8000 --bind 127.0.0.1
+```
 
-### 2. Run locally
+Open [localhost:8000](http://localhost:8000/). The site requires no build step.
 
-Simply open `index.html` in your browser.
+### Contributing
 
-Alternatively, use Python's built-in HTTP server:
-
-\`\`\`bash
-python3 -m http.server 8000
-\`\`\`
-
-Visit:
-
-http://localhost:8000
-
-## Project Structure
-
-\`\`\`text
-angkortoantarctica/
-│
-├── index.html
-├── logos/
-│   ├── og-image.png
-│   ├── favicon.ico
-│   ├── favicon.png
-│   ├── favicon-192.png
-│   └── apple-touch-icon.png
-├── robots.txt
-└── sitemap.xml
-\`\`\`
-
-| File | Description |
-|---|---|
-| `index.html` | Main website, CSS, and JavaScript |
-| `logos/og-image.png` | Social sharing preview image |
-| `logos/favicon.ico` | Browser favicon |
-| `logos/favicon.png` | PNG favicon |
-| `logos/favicon-192.png` | 192 × 192 icon |
-| `logos/apple-touch-icon.png` | Apple touch icon |
-| `robots.txt` | Search engine crawling instructions |
-| `sitemap.xml` | Website sitemap |
-
-## Language Support
-
-The website supports two languages:
-
-- English
-- Khmer (ភាសាខ្មែរ)
-
-Visitors can switch between languages using the navigation menu.
-
-## Contributing
-
-Ideas, feedback, and support for the mission are welcome.
-
-For project collaborations, media enquiries, educational partnerships, or sponsorship opportunities, please contact:
-
-**angkortoantarctica@outlook.com**
-
-Contributions to the website should preserve its lightweight architecture, responsive design, accessibility, and bilingual experience.
-
-## Disclaimer
-
-Expedition costs, funding allocations, sponsorship levels, campaign schedules, and planned legacy activities are indicative project information. They may change as planning and partnerships develop.
-
-Funding targets do not represent secured commitments.
-
----
-
-**From Angkor to Antarctica**
-
-*A Cambodian Gen Z Expedition.*
-
-Taking Cambodia to the bottom of the world.
+For website changes, open a pull request with a short description of what changed. Check the English and Khmer versions on desktop and mobile, especially when editing campaign figures, dates or support links.
